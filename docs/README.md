@@ -1,5 +1,10 @@
 # AbpHelper.CLI
 
+> [!WARNING]
+> **This project is no longer maintained, and the repository is archived.**
+> The last release is [0.29.0 on NuGet](https://www.nuget.org/packages/EasyAbp.AbpHelper/0.29.0). It is not updated for ABP 11 or later.
+> To create solutions and add modules, use [ABP Studio](https://abp.io/studio). To scaffold entities, CRUD code and other features, a coding agent working in your solution now does what this tool did, following your project's own conventions.
+
 [![ABP version](https://img.shields.io/badge/dynamic/xml?style=flat-square&color=yellow&label=abp&query=%2F%2FProject%2FPropertyGroup%2FAbpVersion&url=https%3A%2F%2Fraw.githubusercontent.com%2FEasyAbp%2FAbpHelper.CLI%2Fmaster%2FDirectory.Build.props)](https://abp.io)
 [![NuGet](https://img.shields.io/nuget/v/EasyAbp.AbpHelper.svg?style=flat-square)](https://www.nuget.org/packages/EasyAbp.AbpHelper)
 [![NuGet Download](https://img.shields.io/nuget/dt/EasyAbp.AbpHelper.svg?style=flat-square)](https://www.nuget.org/packages/EasyAbp.AbpHelper)
